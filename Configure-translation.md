@@ -1,0 +1,10 @@
+As a streamer, you can enable translation on your channel using the Google Translation API.
+
+This requires you to create a Google Cloud account and get an API key:
+
+- Create a Google Cloud account https://cloud.google.com/
+- Enable the Cloud Translation API on your projet https://console.cloud.google.com/apis/library/translate.googleapis.com
+- In the left menu, go to APIs & Services -> Credentials
+- Create credentials -> API key
+- Edit API key and restrict it to Cloud Translation API (safer)
+
