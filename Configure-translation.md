@@ -13,7 +13,7 @@ Free trial credits will allow you to ensure everything is working fine before ac
 
 Then you can add any language you want to be translated
 
-Expect a cost around 0.25$/hour/language ( highly variable depending how much you speak )
+Expect a cost around 0.50$/hour/language ( highly variable depending how much you speak )
 
 
 
