@@ -1,0 +1,10 @@
+Ultimate Closed Captions automation is possible using webhooks. This allows quick actions on the dashboard from an external source (like a streamdeck)
+
+If you are often speaking different languages during your streams, you can configure your streamdeck to change your spoken language by simply pushing a button:
+
+- Go to your dashboard and copy your base webhook url
+- Append `?setlang=en-US` to the copied url (replace language code with any other one)
+  - Omitting the language code will allow you to switch between your two most recent spoken languages
+- To check if the url is working, try pasting it in a new tab of your browser, and check the result on your dashboard
+- Configure your streamdeck to run a HTTP GET request in the background when you push a button
+  - With an Elgato streamdeck, this can be done with System:Website action , and checking "GET request in background"
