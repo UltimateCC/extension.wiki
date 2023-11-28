@@ -8,3 +8,7 @@ If you are often speaking different languages during your streams, you can confi
 - To check if the url is working, try pasting it in a new tab of your browser, and check the result on your dashboard
 - Configure your streamdeck to run a HTTP GET request in the background when you push a button
   - With an Elgato streamdeck, this can be done with System:Website action , and checking "GET request in background"
+
+
+If you speak multiple languages, don't forget to add both of your spoken languages to translation target languages.
+Your actual spoken language will be automatically excluded from translation
