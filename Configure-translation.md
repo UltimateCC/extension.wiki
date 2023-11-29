@@ -7,7 +7,7 @@ This requires you to create a Google Cloud account and get an API key
 - In the left menu, go to APIs & Services -> Credentials
 - Create credentials -> API key
 - Optional: Edit API key and restrict it to Cloud Translation API
-- Copy your API key and save it in your dashboard
+- Copy your API key and save it in the dashboard
 
 Then you can add any language you want to be translated
 
