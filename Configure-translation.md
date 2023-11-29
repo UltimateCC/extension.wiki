@@ -11,6 +11,6 @@ This requires you to create a Google Cloud account and get an API key
 
 Then you can add any language you want to be translated
 
-Free trial credits will allow you to ensure everything is working fine before actually paying.
+Free trial credits will allow you to ensure everything is working fine, and estimating your costs before actually paying.
 
 Expect a cost around 0.50$/hour/language ( highly variable depending how much you speak )
