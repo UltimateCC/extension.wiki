@@ -9,7 +9,7 @@ This requires you to create a Google Cloud account and get an API key
 - Optional: Edit API key and restrict it to Cloud Translation API
 - Copy your API key and save it in the dashboard
 
-Then you can add any language you want to be translated
+Then you can add any language you want to be translated !
 
 Free trial credits will allow you to ensure everything is working fine, and estimating your costs before actually paying.
 
