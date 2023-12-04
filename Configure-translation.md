@@ -6,7 +6,8 @@ This requires you to create a Google Cloud account and get an API key
 - Enable the Cloud Translation API on your projet https://console.cloud.google.com/apis/library/translate.googleapis.com
 - In the left menu, go to APIs & Services -> Credentials
 - Create credentials -> API key
-- Optional: Edit API key and restrict it to Cloud Translation API
+- Recommended in case your key leaks: Edit API key and:
+  - Restrict it to Cloud Translation API
 - Copy your API key and save it in the dashboard
 
 Then you can add any language you want to be translated !
