@@ -15,3 +15,16 @@ If you are often speaking different languages during your streams, you can confi
 
 If you speak multiple languages, don't forget to add both of your spoken languages to translation target languages.
 Your actual spoken language will be automatically excluded from translation
+
+## Supported actions
+Other actions can be triggered by webhooks
+
+| Action        | Description |
+| ------------- | ----------- |
+| ?setlang=code | Title       |
+| Paragraph     | Text        |
+| Paragraph     | Text        |
+
+
+
+
