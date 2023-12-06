@@ -19,7 +19,9 @@ Your actual spoken language will be automatically excluded from translation
 ## Supported actions
 Other actions can be triggered by webhooks.
 
-All of these will only work if your dashboard is open
+All of these will only work if your dashboard is open.
+
+This URL format may change in the future.
 
 | Action        | Description |
 | ------------- | ----------- |
