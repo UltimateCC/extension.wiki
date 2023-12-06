@@ -21,9 +21,9 @@ Other actions can be triggered by webhooks
 
 | Action        | Description |
 | ------------- | ----------- |
-| ?setlang=code | Title       |
-| Paragraph     | Text        |
-| Paragraph     | Text        |
+| ?setlang=en-US| Change the current spoken language |
+| ?stop=        | Stop listening |
+| ?start=       | Start listening |
 
 
 
