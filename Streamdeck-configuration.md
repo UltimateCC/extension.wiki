@@ -17,7 +17,9 @@ If you speak multiple languages, don't forget to add both of your spoken languag
 Your actual spoken language will be automatically excluded from translation
 
 ## Supported actions
-Other actions can be triggered by webhooks
+Other actions can be triggered by webhooks.
+
+All of these only work only if your dashboard is open
 
 | Action        | Description |
 | ------------- | ----------- |
