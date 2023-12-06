@@ -1,5 +1,7 @@
 Ultimate Closed Captions automation is possible using webhooks. This allows quick actions on the dashboard from an external source (like a streamdeck)
 
+# Quick language switch from streamdeck
+
 If you are often speaking different languages during your streams, you can configure your streamdeck to change your spoken language by simply pushing a button:
 
 - Go to your dashboard and copy your base webhook url
