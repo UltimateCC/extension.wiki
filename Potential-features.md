@@ -5,9 +5,8 @@ This will help us know what we should work on in priority
 
 <details>
   <summary>Support other Voice Recognition services</summary>
-We are currently using the Web Speech API to have free speech recognition.\
+We are currently using the Web Speech API to have free speech recognition.<br>
 Other alternatives could be supported to maybe allow:
-
 - Voice capture when OBS is running without requiring a web browser tab constantly open
 - Automatic language detection (Microsoft Azure API allows this but is not free)
 - More control over things like punctuation or automatic censoring
@@ -18,23 +17,23 @@ Microsoft Azure Translation API is 50% cheaper than Google API with comparable r
 </details>
 <details>
   <summary>Look into open source translation models</summary>
-Some open source models may allow free translations generated directly on your computer.
+Some open source models may allow free translations generated directly on your computer.<br>
 This process will probably be CPU heavy, with only a limited set of language supported.
 </details>
 <details>
   <summary>Simpler ways to pay for translation</summary>
-Let streamers enable translation without worrying about API keys
-(By paying us directly to enable translation, or letting viewers pay with bits)
-This may even allow streamers to pay less because of quantity discounts
+Let streamers enable translation without worrying about API keys<br>
+(By paying us directly to enable translation, or letting viewers pay with bits)<br>
+This may allow streamers to pay less because of quantity discounts
 </details>
 <details>
   <summary>Send captions text to OBS</summary>
-Connect to OBS (probably using obs-websocket) to integrate captions directly into the stream, this would make them available in VODs, but only in one language (Probably spoken one).
+Connect to OBS (probably using obs-websocket) to integrate captions directly into the stream, this would make them available in VODs, but only in one language (Probably spoken one).<br>
 This captions "track" will also probably be supported on most streaming services.
 </details>
 <details>
   <summary>Captions browser source</summary>
-Integrate your captions directly in your OBS scenes via a browser source.
+Integrate your captions directly in your OBS scenes via a browser source.<br>
 Captions would be visible on any streaming platforms, and anywhere VODs are uploaded next, but viewers wouldn't be able to hide them or choose language/style/position
 </details>
 <details>
