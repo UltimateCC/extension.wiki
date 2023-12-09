@@ -4,7 +4,7 @@ so if you are a streamer please tell us what you want the most in our discord
 This will help us know what we should work on in priority
 
 <details>
-  <summary>Support other Voice Recognition services</summary>
+  <summary>**Support other Voice Recognition services**</summary>
 We are currently using the Web Speech API to have free speech recognition.<br>
 Most alternatives are paid, but supporting them could allow:
 
