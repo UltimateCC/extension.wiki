@@ -5,7 +5,7 @@ This will help us know what we should work on in priority
 
 <details>
   <summary>Support other Voice Recognition services</summary>
-We are currently using the Web Speech API to have free speech recognition.<br>
+We are currently using the Web Speech API to have free speech recognition.\
 Other alternatives could be supported to maybe allow:
 
 - Voice capture when OBS is running without requiring a web browser tab constantly open
