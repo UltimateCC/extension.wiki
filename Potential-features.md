@@ -6,10 +6,10 @@ This will help us know what we should work on in priority
 <details>
   <summary>Support other Voice Recognition services</summary>
 We are currently using the Web Speech API to have free speech recognition.<br>
-Other alternatives could be supported to maybe allow:
+Most alternatives are paid, but supporting them could allow:
 
 - Voice capture when OBS is running without requiring a web browser tab constantly open
-- Automatic language detection (Microsoft Azure API allows this but is not free)
+- Automatic language detection
 - More control over things like punctuation or automatic censoring
 </details>
 <details>
