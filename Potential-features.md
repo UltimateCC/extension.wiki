@@ -1,6 +1,6 @@
 Here is a list of potential streamer-oriented features we are thinking of implementing to make this tool used by more people.
 We probably won't implement everything in this list (or in a very long time),
-so if you are a streamer please tell us what you want the most in our discord
+so if you are a streamer please join our discord to tell us what you want the most.
 This will help us know what we should work on in priority
 
 <details>
