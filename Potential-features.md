@@ -13,35 +13,35 @@ Most alternatives are paid, but supporting them could allow:
 - More control over things like punctuation or automatic censoring
 </details>
 <details>
-  <summary>Cheaper translation using Azure API</summary>
+  <summary><b>Cheaper translation using Azure API</b></summary>
 Microsoft Azure Translation API is 50% cheaper than Google API with comparable results
 </details>
 <details>
-  <summary>Look into open source translation models</summary>
+  <summary><b>Look into open source translation models</b></summary>
 Some open source models may allow free translations generated directly on your computer.<br>
 This process will probably be CPU heavy, with only a limited set of language supported.
 </details>
 <details>
-  <summary>Simpler ways to pay for translation</summary>
+  <summary><b>Simpler ways to pay for translation</b></summary>
 Let streamers enable translation without worrying about API keys<br>
 (By paying us directly to enable translation, or letting viewers pay with bits)<br>
 This may allow streamers to pay less because of quantity discounts
 </details>
 <details>
-  <summary>Send captions text to OBS</summary>
+  <summary><b>Send captions text to OBS</b></summary>
 Connect to OBS (probably using obs-websocket) to integrate captions directly into the stream, this would make them available in VODs, but only in one language (Probably spoken one).<br>
 This captions "track" will also probably be supported on most streaming services.
 </details>
 <details>
-  <summary>Captions browser source</summary>
+  <summary><b>Captions browser source</b></summary>
 Integrate your captions directly in your OBS scenes via a browser source.<br>
 Captions would be visible on any streaming platforms, and anywhere VODs are uploaded next, but viewers wouldn't be able to hide them or choose language/style/position
 </details>
 <details>
-  <summary>Banned words</summary>
+  <summary><b>Banned words</b></summary>
 Allow censoring words so they don't appear in captions (on top of the current automatic censoring out of our control)
 </details>
 <details>
-  <summary>Export generated captions</summary>
+  <summary><b>Export generated captions</b></summary>
 Save captions transcript as SRT files. This would allow you to combine them later to VODs
 </details>
