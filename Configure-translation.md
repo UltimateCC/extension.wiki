@@ -12,7 +12,7 @@ This requires you to create a Google Cloud account and get an API key
 - Copy your API key and save it in the dashboard
 
 If you encounter error "403: Forbidden" when saving your key:
-- Check again if (Cloud translation API)[https://console.cloud.google.com/apis/library/translate.googleapis.com] is enabled
+- Check again if [Cloud translation API](https://console.cloud.google.com/apis/library/translate.googleapis.com) is enabled
 
 Then you can add any language you want to be translated !
 
