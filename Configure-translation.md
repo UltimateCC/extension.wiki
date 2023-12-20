@@ -19,8 +19,6 @@ Then you can add any language you want to be translated !
 
 Free trial credits will allow you to ensure everything is working fine, and estimating your costs before actually paying.
 
-Note: When saving your key, we try a 2 character long request to the API to ensure your key is valid
-
 Expect a cost around 0.70$/hour/language ( highly variable depending how much you speak )
 
 
