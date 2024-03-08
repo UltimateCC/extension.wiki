@@ -1,4 +1,3 @@
-(Available soon)
 Ultimate Closed Captions can connect to OBS internal websocket server
 
 - In OBS, Open menu "Tools" (Alt+T) -> Websocket server settings
