@@ -28,20 +28,6 @@ Let streamers enable translation without worrying about API keys<br>
 This may allow streamers to pay less because of quantity discounts
 </details>
 <details>
-  <summary><b>Send captions text to OBS</b></summary>
-Connect to OBS (probably using obs-websocket) to integrate captions directly into the stream, this would make them available in VODs, but only in one language (Probably spoken one).<br>
-This captions "track" will also probably be supported on most streaming services.
-</details>
-<details>
-  <summary><b>Captions browser source</b></summary>
-Integrate your captions directly in your OBS scenes via a browser source.<br>
-Captions would be visible on any streaming platforms, and anywhere VODs are uploaded next, but viewers wouldn't be able to hide them or choose language/style/position
-</details>
-<details>
-  <summary><b>Banned words</b></summary>
-Allow censoring words so they don't appear in captions (on top of the current automatic censoring out of our control)
-</details>
-<details>
   <summary><b>Export generated captions</b></summary>
 Save captions transcript as SRT files. This would allow you to combine them later to VODs
 </details>
