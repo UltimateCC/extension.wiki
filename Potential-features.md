@@ -13,10 +13,6 @@ Most alternatives are paid, but supporting them could allow:
 - More control over things like punctuation or automatic censoring
 </details>
 <details>
-  <summary><b>Cheaper translation using Azure API</b></summary>
-Microsoft Azure Translation API is 50% cheaper than Google API with comparable results
-</details>
-<details>
   <summary><b>Look into open source translation models</b></summary>
 Some open source models may allow free translations generated directly on your computer.<br>
 This process will probably be CPU heavy, with only a limited set of language supported.
